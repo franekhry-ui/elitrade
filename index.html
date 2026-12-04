@@ -1,0 +1,122 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ELITRADE — Master The Markets</title>
+<meta name="description" content="ELITRADE — Trading education, Forex, Crypto and financial markets.">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:#080808;color:#f5f2eb;font-family:Arial,sans-serif}
+header{height:80px;padding:0 8%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #252018;position:sticky;top:0;background:#080808;z-index:10}
+.logo{font-size:27px;font-weight:800;letter-spacing:3px;color:#d4ad61}
+nav{display:flex;gap:25px}
+nav a{color:#ddd;text-decoration:none;font-size:12px;letter-spacing:1px}
+nav a:hover{color:#d4ad61}
+.hero{min-height:650px;padding:130px 10%;display:flex;flex-direction:column;justify-content:center;background:radial-gradient(ellipse at 75% 40%,#302414 0%,#11100d 35%,#080808 75%)}
+.tag{color:#d4ad61;letter-spacing:4px;font-size:12px;margin-bottom:25px}
+h1{font-size:clamp(48px,8vw,95px);line-height:1.05;max-width:850px}
+h1 span{color:#d4ad61}
+.hero p{color:#aaa;max-width:520px;line-height:1.8;margin:25px 0}
+.btn{display:inline-block;padding:16px 27px;background:#d4ad61;color:#080808;text-decoration:none;font-weight:bold;letter-spacing:1px;width:max-content}
+section{padding:90px 10%}
+.section-tag{color:#d4ad61;font-size:12px;letter-spacing:3px;margin-bottom:15px}
+h2{font-size:38px;margin-bottom:18px}
+.intro{color:#999;line-height:1.8;max-width:650px;margin-bottom:40px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
+.card{background:#111;border:1px solid #30291e;padding:30px;min-height:220px;transition:.3s}
+.card:hover{border-color:#d4ad61;transform:translateY(-4px)}
+.card small{color:#d4ad61;letter-spacing:2px}
+.card h3{margin:22px 0 12px;font-size:22px}
+.card p{color:#999;line-height:1.7;font-size:14px}
+.price{color:#d4ad61;margin-top:20px;font-size:20px}
+.about{background:#100e0b}
+footer{padding:35px 10%;border-top:1px solid #30291e;color:#777;font-size:13px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer span{color:#d4ad61}
+@media(max-width:700px){
+header{padding:0 5%;height:auto;min-height:75px;flex-wrap:wrap;gap:15px;padding-top:15px;padding-bottom:15px}
+nav{gap:13px;flex-wrap:wrap}
+nav a{font-size:10px}
+.hero{padding:100px 7%;min-height:550px}
+section{padding:70px 7%}
+h2{font-size:30px}
+}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">ELITRADE.</div>
+<nav>
+<a href="#home">HOME</a>
+<a href="#ebooks">E-BOOKS</a>
+<a href="#courses">COURSES</a>
+<a href="#markets">MARKETS</a>
+<a href="#about">ABOUT</a>
+<a href="#contact">CONTACT</a>
+</nav>
+</header>
+
+<main>
+<div class="hero" id="home">
+<div class="tag">THE ART OF UNDERSTANDING MARKETS</div>
+<h1>MASTER THE <span>MARKETS.</span></h1>
+<p>Build your knowledge. Understand financial markets. Learn the principles of Forex, Crypto and Trading with ELITRADE.</p>
+<a class="btn" href="#courses">EXPLORE EDUCATION</a>
+</div>
+
+<section id="markets">
+<div class="section-tag">01 / FINANCIAL MARKETS</div>
+<h2>Explore the markets.</h2>
+<p class="intro">Discover the fundamentals of the financial world and understand how different markets work.</p>
+<div class="grid">
+<div class="card"><small>01 / FOREX</small><h3>Forex Market</h3><p>Learn about currency pairs, exchange rates, pips and the fundamentals of the foreign exchange market.</p></div>
+<div class="card"><small>02 / CRYPTO</small><h3>Cryptocurrency</h3><p>Understand blockchain technology, digital assets, Bitcoin and the basics of crypto markets.</p></div>
+<div class="card"><small>03 / TRADING</small><h3>Trading Basics</h3><p>Explore charts, technical analysis, market structure and risk management.</p></div>
+</div>
+</section>
+
+<section id="ebooks" class="about">
+<div class="section-tag">02 / KNOWLEDGE LIBRARY</div>
+<h2>Knowledge in your hands.</h2>
+<p class="intro">Practical educational guides designed to help you understand financial markets step by step.</p>
+<div class="grid">
+<div class="card"><small>E-BOOK 01</small><h3>Trading From Zero</h3><p>A beginner's introduction to financial markets and trading terminology.</p><div class="price">Coming soon</div></div>
+<div class="card"><small>E-BOOK 02</small><h3>Technical Analysis</h3><p>Learn the foundations of charts, trends and technical indicators.</p><div class="price">Coming soon</div></div>
+<div class="card"><small>E-BOOK 03</small><h3>Crypto Fundamentals</h3><p>An educational guide to blockchain and cryptocurrency markets.</p><div class="price">Coming soon</div></div>
+</div>
+</section>
+
+<section id="courses">
+<div class="section-tag">03 / ELITRADE ACADEMY</div>
+<h2>Learn at your own pace.</h2>
+<p class="intro">Structured educational courses, divided into clear lessons for independent learning.</p>
+<div class="grid">
+<div class="card"><small>COURSE 01</small><h3>Trading Essentials</h3><p>Understand how financial markets work, key terminology and the basics of risk.</p></div>
+<div class="card"><small>COURSE 02</small><h3>Forex Academy</h3><p>Discover currency pairs, pips, spreads and the Forex market.</p></div>
+<div class="card"><small>COURSE 03</small><h3>Crypto Academy</h3><p>Explore blockchain, digital assets and cryptocurrency fundamentals.</p></div>
+</div>
+</section>
+
+<section id="about" class="about">
+<div class="section-tag">04 / OUR PHILOSOPHY</div>
+<h2>Knowledge before decisions.</h2>
+<p class="intro">ELITRADE is an educational project focused on financial literacy, market knowledge and responsible learning. We believe understanding comes before action.</p>
+</section>
+
+<section id="contact">
+<div class="section-tag">05 / GET IN TOUCH</div>
+<h2>Contact ELITRADE.</h2>
+<p class="intro">Have a question about our educational materials? Get in touch.</p>
+<a class="btn" href="mailto:contact@elitrade.example">CONTACT US</a>
+</section>
+</main>
+
+<footer>
+<div>© 2026 <span>ELITRADE</span>. All rights reserved.</div>
+<div>Education only. Not financial advice.</div>
+</footer>
+</body>
+</html>
+```
